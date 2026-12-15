@@ -58,7 +58,7 @@ To install the required libraries, run:
 python -m pip install -r requirements.txt
 ```
 
-Then open `notebooks/final_analysis.ipynb` in Jupyter or VS Code and run the cells in order.
+Then open notebooks/final_analysis.ipynb in Jupyter or VS Code, making sure the notebook's working directory is set to notebooks/. Run the cells in order, starting from the first cell.
 
 To run the tests from the main project folder:
 
